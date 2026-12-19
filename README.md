@@ -18,6 +18,12 @@ I built a dashboard with pandas, Dash, and Plotly to explore sales by product an
 
 DealFlow turns free-form Telegram messages into structured offers. It checks for duplicates before saving offers to Google Sheets and forwarding them to a destination group.
 
+## [Homelab & infrastructure](https://github.com/ruan-ds/homelab)
+
+I repurposed a 2010 HP Mini with 2 GB of RAM to run DealFlow on a headless Debian installation. I administer the server over SSH and manage DealFlow with systemd. Reusing the netbook let me put idle hardware to work while keeping power consumption in mind.
+
+I also [documented how I used tcpdump to investigate an SSH connection that stalled even though ping worked](https://pt.linkedin.com/posts/ruanviniciussouza_networking-linux-debian-activity-7494555534545723392-JMRz).
+
 ## Currently learning
 
 I'm studying Rust, with a focus on ownership, borrowing, and memory management.
