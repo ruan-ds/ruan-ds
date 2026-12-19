@@ -2,7 +2,7 @@
 
 I build Python APIs, data dashboards, and automation tools. At ArcelorMittal, I worked with spreadsheets and prepared reports on operational issues. That experience shaped the questions I ask when building software. Where does the data come from? What can go wrong? How can someone check the result?
 
-I'm based in Brazil and open to junior backend and data roles, including opportunities in Portugal.
+I'm based in Brazil and open to junior backend and data roles, including opportunities in Europe.
 
 ## Selected projects
 
